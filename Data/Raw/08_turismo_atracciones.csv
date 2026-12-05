@@ -1,0 +1,249 @@
+id_registro,fecha_mes,atraccion,provincia,region,visitantes_nacionales,visitantes_extranjeros,gasto_promedio_usd,calificacion_promedio
+TU0171,2025-06-01,Malecón 2000,Guayas,Costa,8428,2276,82.6,4.3
+TU0125,2025-01-01,Baños de Agua Santa,Tungurahua,Sierra,10128,3694,83.8,4.4
+TU0121,2025-01-01,Malecón 2000,Guayas,Costa,7717,4525,56.9,4.0
+TU0019,2024-02-01,Cuyabeno,Sucumbíos,Amazonía,12310,2701,37.2,4.6
+TU0001,2024-01-01,Malecón 2000,Guayas,Costa,5276,1759,74.0,4.5
+TU0088,2024-09-01,Islas Galápagos,Galápagos,Insular,9231,7715,369.5,4.4
+TU0235,2025-12-01,Baños de Agua Santa,Tungurahua,Sierra,17533,2793,76.5,4.2
+TU0008,2024-01-01,Islas Galápagos,Galápagos,Insular,12966,8244,352.4,4.6
+TU0212,2025-10-01,Mitad del Mundo,Pichincha,Sierra,12074,1153,60.5,4.1
+TU0079,2024-08-01,Cuyabeno,Sucumbíos,Amazonía,13909,3464,86.4,4.6
+TU0050,2024-05-01,Ingapirca,Cañar,Sierra,4402,2900,52.7,4.5
+TU0082,2024-09-01,Mitad del Mundo,Pichincha,Sierra,8774,3978,61.3,4.3
+TU0151,2025-04-01,Malecón 2000,Guayas,Costa,6933,4158,80.7,4.8
+TU0016,2024-02-01,Montañita,Santa Elena,Costa,12144,3058,45.0,4.7
+TU0223,2025-11-01,Teleférico de Quito,Pichincha,Sierra,12488,2833,69.3,4.4
+TU0148,2025-03-01,Islas Galápagos,Galápagos,Insular,9617,7279,345.4,4.3
+TU0057,2024-06-01,Puerto López,Manabí,Costa,9635,2336,67.3,3.8
+TU0090,2024-09-01,Ingapirca,Cañar,Sierra,9871,3427,69.9,4.4
+TU0196,2025-08-01,Montañita,Santa Elena,Costa,11142,5434,56.7,4.6
+TU0067,2024-07-01,Puerto López,Manabí,Costa,10995,3288,52.0,4.5
+TU0025,2024-03-01,Baños de Agua Santa,Tungurahua,Sierra,,3751,62.8,4.6
+TU0204,2025-09-01,Parque Nacional Cajas,Azuay,Sierra,7846,2551,52.1,4.0
+TU0166,2025-05-01,Montañita,Santa Elena,Costa,10499,4273,72.5,3.9
+TU0035,2024-04-01,Baños de Agua Santa,Tungurahua,Sierra,8014,2837,101.6,4.6
+TU0164,2025-05-01,Parque Nacional Cajas,Azuay,Sierra,6752,3700,58.2,4.2
+TU0178,2025-06-01,Islas Galápagos,Galápagos,Insular,9971,7157,355.0,4.2
+TU0031,2024-04-01,Malecón 2000,Guayas,Costa,10887,2444,70.5,4.4
+TU0103,2024-11-01,Teleférico de Quito,Pichincha,Sierra,9793,1869,37.4,4.5
+TU0238,2025-12-01,Islas Galápagos,Galápagos,Insular,13014,6454,368.0,4.6
+TU0186,2025-07-01,Montañita,Santa Elena,Costa,10767,2405,52.2,4.3
+TU0111,2024-12-01,Malecón 2000,Guayas,Costa,13517,1585,59.6,3.9
+TU0107,2024-11-01,Puerto López,Manabí,Costa,11464,2587,60.7,4.3
+TU0189,2025-07-01,Cuyabeno,Sucumbíos,Amazonía,12464,4145,51.5,3.8
+TU0077,2024-08-01,Puerto López,Manabí, Costa,14938,4927,39.7,4.3
+TU0128,2025-01-01,Islas Galápagos,Galápagos,Insular,5284,8932,324.4,4.6
+TU0220,2025-10-01,Ingapirca,Cañar,Sierra,6110,3358,62.2,4.1
+TU0083,2024-09-01,Teleférico de Quito,Pichincha,Sierra,12409,1911,70.5,4.7
+TU0132,2025-02-01,,Pichincha,Sierra,15103,3492,93.5,4.2
+TU0208,2025-09-01,Islas Galápagos,Galápagos,Insular,7111,7455,370.2,3.9
+TU0127,2025-01-01,Puerto López,Manabí,Costa,6454,1476,35.3,4.4
+TU0108,2024-11-01,Islas Galápagos,Galápagos,Insular,7374,8753,372.7,4.0
+TU0211,2025-10-01,Malecón 2000,Guayas,Costa,8786,2334,85.7,4.8
+TU0011,2024-02-01,Malecón 2000,Guayas,Costa,15016,3502,50.5,4.5
+TU0114,01/12/2024,Parque Nacional Cajas,Azuay,Sierra,13723,3300,67.1,4.6
+TU0023,2024-03-01,,Pichincha,Sierra,8101,3821,97.6,4.0
+TU0013,2024-02-01,Teleférico de Quito,Pichincha,Sierra,10342,2948,64.9,4.7
+TU0175,2025-06-01,Baños de Agua Santa,Tungurahua,Sierra,12270,1785,73.3,4.3
+TU0070,2024-07-01,Ingapirca,Cañar,Sierra,10581,3476,76.8,4.6
+TU0129,2025-01-01,Cuyabeno,Sucumbíos,Amazonía,11287,4034,71.0,4.3
+TU0151,2025-04-01,Malecón 2000,Guayas,Costa,6933,4158,80.7,4.8
+TU0017,2024-02-01,Puerto López,Manabí,Costa,7891,3038,60.7,4.1
+TU0092,2024-10-01,Mitad del Mundo,Pichincha,Sierra,6914,2306,38.4,3.8
+TU0137,2025-02-01,Puerto López,Manabí,Costa,14857,2166,44.8,4.3
+TU0037,2024-04-01,Puerto López,Manabí,Costa,9672,2756,62.4,4.6
+TU0154,2025-04-01,Parque Nacional Cajas,Azuay,Sierra,7899,2854,83.4,4.3
+TU0122,2025-01-01,Mitad del Mundo,Pichincha,Sierra,10150,2386,40.4,4.3
+TU0032,2024-04-01,Mitad del Mundo,Pichincha,Sierra,12757,4070,52.4,4.4
+TU0158,2025-04-01,Islas Galápagos,Galápagos,Insular,10440,7412,363.1,4.3
+TU0015,2024-02-01,Baños de Agua Santa,Tungurahua,Sierra,11745,3221,67.6,4.2
+TU0156,2025-04-01,Montañita,Santa Elena,Costa,10233,1646,39.6,4.5
+TU0177,2025-06-01,Puerto López,Manabí,Costa,9318,2469,59.0,4.4
+TU0219,2025-10-01,Cuyabeno,Sucumbíos,Amazonía,10170,2652,54.2,4.7
+TU0022,2024-03-01,Mitad del Mundo,Pichincha,Sierra,4150,4121,65.1,4.4
+TU0063,2024-07-01,Teleférico de Quito,Pichincha,Sierra,13463,3536,59.5,4.5
+TU0004,2024-01-01,Parque Nacional Cajas,Azuay,Sierra,10855,4773,82.3,4.4
+TU0226,2025-11-01, Montañita,Santa Elena,Costa,7130,2492,49.6,4.4
+TU0231,2025-12-01,Malecón 2000,Guayas,Costa,12865,2667,85.9,3.8
+TU0088,2024-09-01,Islas Galápagos,Galápagos,Insular,9231,7715,369.5,4.4
+TU0026,2024-03-01,Montañita,Santa Elena,Costa,15016,3264,59.0,5.0
+TU0061,2024-07-01,Malecón 2000,Guayas,Costa,14899,3320,44.1,4.7
+TU0162,2025-05-01,Mitad del Mundo,Pichincha,Sierra,9960,2339,55.2,45.0
+TU0131,2025-02-01,Malecón 2000,Guayas,Costa,9025,2481,46.5,4.2
+TU0176,2025-06-01,Montañita,Santa Elena,Costa,,3593,"76,8",4.4
+TU0109,2024-11-01,Cuyabeno,Sucumbíos,Amazonía,7643,4350,42.1,4.5
+TU0027,2024-03-01,Puerto López,Manabí,Costa,7363,3307,48.8,4.2
+TU0161,2025-05-01,Malecón 2000,Guayas,Costa,8636,2921,57.4,4.6
+TU0169,2025-05-01,Cuyabeno,Sucumbíos,Amazonía,9072,3456,30.5,4.8
+TU0143,2025-03-01,Teleférico de Quito,Pichincha,Sierra,8845,3736,53.7,4.3
+TU0228,2025-11-01,Islas Galápagos,Galápagos,Insular,10994,6208,347.5,4.5
+TU0236,2025-12-01,Montañita,Santa Elena,Costa,11261,2212,55.8,4.1
+TU0172,2025-06-01,Mitad del Mundo,Pichincha,Sierra,10731,3030,79.1,4.5
+TU0006,2024-01-01,Montañita,Santa Elena,Costa,7156,1655,"39,1",4.2
+TU0069,2024-07-01,Cuyabeno,Sucumbíos,Amazonía,13215,4816,63.7,4.3
+TU0144,2025-03-01,Parque Nacional Cajas,Azuay,Sierra,11321,1581,54.2,4.3
+TU0150,2025-03-01,Ingapirca,Cañar,Sierra,10169,2804,59.9,4.6
+TU0136,2025-02-01,Montañita,Santa Elena,Costa,11487,2824,72.5,3.8
+TU0053,2024-06-01,Teleférico de Quito,Pichincha,Sierra,9063,2167,60.2,4.2
+TU0040,2024-04-01,Ingapirca,Cañar,Sierra,10646,3092,58.8,4.5
+TU0116,2024-12-01,Montañita,Santa Elena,Costa,14101,2877,50.7,4.1
+TU0195,2025-08-01,Baños de Agua Santa,Tungurahua,Sierra,,3655,57.6,4.4
+TU0073,2024-08-01,Teleférico de Quito,Pichincha,Sierra,12660,4317,54.9,4.8
+TU0163,2025-05-01,Teleférico de Quito,Pichincha,Sierra,12045,1388,66.9,4.2
+TU0030,2024-03-01,Ingapirca,Cañar,Sierra,7897,3846,92.0,3.9
+TU0188,2025-07-01,Islas Galápagos,Galápagos,Insular,13223,10414,337.5,4.5
+TU0071,2024-08-01,Malecón 2000,Guayas,Costa,15373,4409,60.1,4.2
+TU0130,2025-01-01,Ingapirca,Cañar,Sierra,9144,3129,50.6,4.2
+TU0199,2025-08-01,Cuyabeno,Sucumbíos,Amazonía,13246,3275,73.8,4.2
+TU0101,2024-11-01,Malecón 2000,Guayas,Costa,10062,1421,57.5,4.3
+TU0190,2025-07-01,Ingapirca,Cañar,Sierra,10653,4085,65.5,3.8
+TU0239,2025-12-01,Cuyabeno,Sucumbíos,Amazonía,11217,4294,45.2,4.1
+TU0034,2024-04-01,Parque Nacional Cajas,Azuay,Sierra,10922,420,50.0,4.2
+TU0087,2024-09-01,Puerto López,Manabí,Costa,4173,2435,84.9,4.2
+TU0155,2025-04-01,Baños de Agua Santa,Tungurahua,Sierra,6067,2407,77.7,4.3
+TU0206,01/09/2025,Montañita,Santa Elena,Costa,9540,2126,63.7,4.8
+TU0097,2024-10-01,Puerto López,Manabí,Costa,11998,2442,51.6,4.5
+TU0209,2025-09-01,Cuyabeno,Sucumbíos,Amazonía,10167,2996,61.1,4.5
+TU0192,2025-08-01,Mitad del Mundo,Pichincha,Sierra,12803,4297,51.6,4.5
+TU0051,2024-06-01,Malecón 2000,Guayas,Costa,4339,2392,96.8,4.4
+TU0042,2024-05-01,Mitad del Mundo,Pichincha,Sierra,11828,4038,46.6,4.8
+TU0191,2025-08-01,Malecón 2000,Guayas,Costa,13651,4023,57.3,4.2
+TU0075,2024-08-01,Baños de Agua Santa,Tungurahua,Sierra,10872,4166,71.8,4.3
+TU0170,2025-05-01,Ingapirca,Cañar,Sierra,8269,1773,49.2,4.0
+TU0181,2025-07-01,Malecón 2000,Guayas,Costa,14834,2930,63.6,4.4
+TU0193,2025-08-01,Teleférico de Quito,Pichincha,Sierra,18038,3973,44.1,4.1
+TU0173,2025-06-01,Teleférico de Quito,Pichincha,SIERRA,13516,2910,51.7,4.2
+TU0110,2024-11-01,Ingapirca,Cañar,Sierra,8417,2771,64.3,4.5
+TU0074,01/08/2024,Parque Nacional Cajas,Azuay,Sierra,11762,3548,74.5,4.0
+TU0060,2024-06-01,Ingapirca,Cañar,Sierra,9492,4870,60.9,4.2
+TU0153,2025-04-01,Teleférico de Quito,Pichincha,Sierra,10575,2315,63.0,4.1
+TU0234,2025-12-01,Parque Nacional Cajas,Azuay,Sierra,11434,2941,48.7,4.6
+TU0147,2025-03-01,Puerto López,Manabí,Costa,5302,3126,75.2,3.8
+TU0194,2025-08-01,Parque Nacional Cajas,Azuay,Sierra,11402,4366,32.9,4.5
+TU0167,2025-05-01,Puerto López,Manabí,Costa,13586,2691,43.5,3.9
+TU0145,2025-03-01,Baños de Agua Santa,Tungurahua,Sierra,8865,2090,57.9,4.5
+TU0214,2025-10-01,Parque Nacional Cajas,Azuay,Sierra,6724,3307,61.8,4.4
+TU0065,2024-07-01,Baños de Agua Santa,Tungurahua,Sierra,15187,2911,72.9,4.4
+TU0084,2024-09-01,Parque Nacional Cajas,Azuay,Sierra,9272,2614,71.5,4.2
+TU0102,2024-11-01,,Pichincha,Sierra,12902,2112,58.8,4.0
+TU0007,2024-01-01,Puerto López,Manabí,Costa,12234,2757,60.9,4.0
+TU0207,2025-09-01,Puerto López,Manabí,Costa,6290,1965,46.8,4.6
+TU0028,2024-03-01,Islas Galápagos,Galápagos,Insular,5401,7551,331.4,4.8
+TU0105,2024-11-01,Baños de Agua Santa,Tungurahua,Sierra,6776,3686,46.4,4.3
+TU0121,2025-01-01,Malecón 2000,Guayas,Costa,7717,4525,56.9,4.0
+TU0021,2024-03-01, Malecón 2000,Guayas,Costa,10325,1816,45.8,4.4
+TU0039,2024-04-01,Cuyabeno,Sucumbíos,Amazonía,10659,3143,38.5,4.1
+TU0054,2024-06-01,Parque Nacional Cajas,Azuay,Sierra,5536,3227,53.8,4.5
+TU0062,2024-07-01,Mitad del Mundo,Pichincha,Sierra,13669,3017,58.2,4.1
+TU0045,2024-05-01,Baños de Agua Santa,Tungurahua,Sierra,10096,3955,50.4,4.0
+TU0113,2024-12-01,Teleférico de Quito,Pichincha,Sierra,14106,1576,46.2,4.3
+TU0115,2024-12-01,Baños de Agua Santa,Tungurahua,Sierra,12019,3103,82.3,5
+TU0012,2024-02-01,Mitad del Mundo,Pichincha, Sierra,14463,3039,57.5,4.4
+TU0010,2024-01-01,Ingapirca,Cañar,Sierra,11328,1572,30.1,4.2
+TU0046,2024-05-01,Montañita,Santa Elena,Costa,7753,2123,34.3,4.4
+TU0038,2024-04-01,Islas Galápagos,Galápagos,Insular,6930,7531,369.2,4.4
+TU0018,2024-02-01,Islas Galápagos,Galápagos,Insular,19451,7252,375.1,4.2
+TU0003,2024-01-01,Teleférico de Quito,Pichincha,Sierra,7716,2436,65.9,4.3
+TU0089,2024-09-01,Cuyabeno,Sucumbíos,Amazonía,4275,4018,42.5,4.5
+TU0099,2024-10-01,Cuyabeno,Sucumbíos,Amazonía,12824,2571,63.8,3.8
+TU0029,2024-03-01,Cuyabeno,Sucumbíos,Amazonía,11960,3953,75.3,4.6
+TU0009,2024-01-01,Cuyabeno,Sucumbíos,Amazonía,9763,3168,67.5,4.4
+TU0041,2024-05-01,Malecón 2000,Guayas,Costa,9382,2091,63.0,4.2
+TU0094,2024-10-01,Parque Nacional Cajas,Azuay,Sierra,8717,2970,60.4,4.4
+TU0123,2025-01-01,Teleférico de Quito,Pichincha,Sierra,8949,3654,59.1,4.4
+TU0149,2025-03-01,Cuyabeno,Sucumbíos,Amazonía,9291,3117,72.4,
+TU0076,2024-08-01,montañita,Santa Elena,COSTA,11736,4565,97.7,4.8
+TU0044,2024-05-01,Parque Nacional Cajas,Azuay,Sierra,11431,4277,58.1,4.1
+TU0059,2024-06-01,Cuyabeno,Sucumbíos,AMAZONÍA,6331,1849,77.7,4.4
+TU0014,2024-02-01,Parque Nacional Cajas,Azuay,Sierra,11852,4172,66.6,4.6
+TU0036,2024-04-01,Montañita,Santa Elena,Costa,10008,4812,63.7,4.0
+TU0058,2024-06-01,,Galápagos,Insular,10483,6458,333.9,4.6
+TU0225,2025-11-01,Baños de Agua Santa,Tungurahua,Sierra,6480,1171,65.7,4.2
+TU0182,2025-07-01,Mitad del Mundo,Pichincha,Sierra,15440,5891,95.6,4.0
+TU0036,2024-04-01,Montañita,Santa Elena,Costa,10008,4812,63.7,4.0
+TU0081,2024-09-01,Malecón 2000,Guayas,Costa,12377,4170,54.7,4.8
+TU0112,2024-12-01,Mitad del Mundo,Pichincha,Sierra,13974,3347,58.4,4.7
+TU0240,2025-12-01,Ingapirca,Cañar,Sierra,18025,3795,76.7,4.0
+TU0068,2024-07-01,Islas Galápagos,Galápagos,Insular,13628,9465,360.3,4.9
+TU0141,2025-03-01,malecón 2000,Guayas,Costa,10650,4374,58.7,4.6
+TU0207,2025-09-01,Puerto López,Manabí,Costa,6290,1965,46.8,4.6
+TU0215,2025-10-01,Baños de Agua Santa,Tungurahua,Sierra,8751,3651,34.8,4.5
+TU0095,2024-10-01,Baños de Agua Santa,Tungurahua,Sierra,8764,3132,59.9,4.0
+TU0048,2024-05-01,Islas Galápagos,Galápagos,Insular,9872,8506,363.3,4.9
+TU0119,2024-12-01,Cuyabeno,Sucumbíos,Amazonía,12574,3596,46.3,3.8
+TU0227,2025-11-01,Puerto López,Manabí,Costa,11987,4029,49.5,4.6
+TU0203,2025-09-01,Teleférico de Quito,Pichincha,Sierra,10476,1520,41.1,
+TU0159,2025-04-01,Cuyabeno,Sucumbíos,Amazonía,11006,3284,39.3,4.2
+TU0135,2025-02-01,Baños de Agua Santa,Tungurahua,Sierra,,2828,61.0,4.1
+TU0047,2024-05-01,Puerto López,Manabí,Costa,9586,1347,76.9,4.0
+TU0237,2025-12-01,Puerto López,Manabí,Costa,13133,3205,47.6,4.1
+TU0080,2024-08-01,Ingapirca,Cañar,Sierra,19224,4814,82.9,4.3
+TU0078,2024-08-01,Islas Galápagos,Galápagos,Insular,8908,10160,350.0,4.4
+TU0197,2025-08-01,Puerto López,Manabí,Costa,15524,2445,84.4,3.6
+TU0221,2025-11-01,Malecón 2000,Guayas,Costa,10584,4609,60.5,4.6
+TU0205,2025-09-01,Baños de Agua Santa,Tungurahua,Sierra,9986,3901,54.0,4.2
+TU0199,2025-08-01,Cuyabeno,Sucumbíos,Amazonía,13246,3275,73.8,4.2
+TU0056,2024-06-01,Montañita,Santa Elena,Costa,7886,2740,47.4,4.3
+TU0020,2024-02-01,Ingapirca,Cañar,Sierra,16774,2402,28.1,4.4
+TU0230,2025-11-01,Ingapirca,Cañar,Sierra,10816,2744,82.1,4.1
+TU0198,2025-08-01,Islas Galápagos,Galápagos,Insular,15312,8980,344.6,4.4
+TU0072,2024-08-01,Mitad del Mundo,Pichincha,Sierra,15498,3835,42.4,4.2
+TU0093,2024-10-01,Teleférico de Quito,Pichincha,Sierra,10691,2714,46.3,4.4
+TU0066,2024-07-01,Montañita,Santa Elena,Costa,15033,4963,58.7,4.1
+TU0216,2025-10-01,Montañita,Santa Elena,Costa,8234,3655,87.3,4.6
+TU0033,2024-04-01,Teleférico de Quito,Pichincha,Sierra,8397,2817,52.2,4.1
+TU0222,2025-11-01,Mitad del Mundo,Pichincha,Sierra,10480,1855,30.7,4.4
+TU0133,2025-02-01,Teleférico de Quito,Pichincha,Sierra,13765,4221,64.9,4.3
+TU0055,2024-06-01,BAÑOS DE AGUA SANTA,Tungurahua,Sierra,7810,2593,63.3,4.2
+TU0168,2025-05-01,Islas Galápagos,Galápagos,Insular,11520,7683,366.7,4.3
+TU0085,2024-09-01,Baños de Agua Santa,Tungurahua,Sierra,9989,3313,42.3,4.2
+TU0201,2025-09-01,Malecón 2000,Guayas,Costa,6353,1724,34.8,4.2
+TU0117,2024-12-01,Puerto López,Manabí,Costa,13036,4293,33.4,4.7
+TU0040,2024-04-01,Ingapirca,Cañar,Sierra,10646,3092,58.8,4.5
+TU0229,2025-11-01,Cuyabeno,Sucumbíos,Amazonía,10043,3949,52.7,4.2
+TU0184,2025-07-01,Parque Nacional Cajas,Azuay,Sierra,12882,4246,"67,1",4.3
+TU0043,2024-05-01,Teleférico de Quito,Pichincha,Sierra,13105,1601,77.0,4.7
+TU0213,2025-10-01,Teleférico de Quito,Pichincha,Sierra,8764,2464,74.4,4.2
+TU0152,2025-04-01,Mitad del Mundo,Pichincha,Sierra,11312,2012,39.5,4.6
+TU0106,2024-11-01,Montañita,Santa Elena,Costa,9041,2775,25.1,3.9
+TU0134,2025-02-01,Parque Nacional Cajas,Azuay,Sierra,13007,952,44.3,4.3
+TU0052,2024-06-01,Mitad del Mundo,Pichincha,Sierra,7314,2199,46.7,4.3
+TU0091,2024-10-01,Malecón 2000,Guayas,Costa,12980,2936,56.4,4.5
+TU0005,2024-01-01,Baños de Agua Santa,Tungurahua,Sierra,5821,3050,60.2,4.2
+TU0024,2024-03-01,Parque Nacional Cajas,Azuay,Sierra,8887,4522,49.7,4.2
+TU0064,2024-07-01,Parque Nacional Cajas,Azuay,Sierra,15022,5196,30.7,3.7
+TU0210,2025-09-01,Ingapirca,Cañar,Sierra,7776,9999999,75.4,4.5
+TU0141,2025-03-01,malecón 2000,Guayas,Costa,10650,4374,58.7,4.6
+TU0120,2024-12-01,Ingapirca,Cañar,Sierra,10076,3183,40.0,3.5
+TU0217,2025-10-01,Puerto López,Manabí,Costa,7214,2843,75.3,4.1
+TU0174,2025-06-01,Parque Nacional Cajas,Azuay,Sierra,8268,930,57.8,4.4
+TU0202,2025-09-01,Mitad del Mundo,Pichincha,Sierra,6908,2644,85.7,4.4
+TU0233,2025-12-01,Teleférico de Quito,Pichincha,Sierra,13501,3066,65.6,4.0
+TU0218,2025-10-01,Islas Galápagos,Galápagos,Insular,7372,8246,343.6,3.9
+TU0160,2025-04-01,Ingapirca,Cañar,Sierra,10186,4105,71.1,4.6
+TU0187,2025-07-01,Puerto López,Manabí,Costa,14020,2936,67.5,3.9
+TU0138,2025-02-01,islas galápagos,Galápagos,Insular,14908,7411,350.2,4.5
+TU0124,2025-01-01,Parque Nacional Cajas,Azuay,Sierra,9390,1963,65.4,4.1
+TU0183,2025-07-01,Teleférico de Quito,Pichincha,Sierra,10078,3887,62.6,4.1
+TU0165,2025-05-01,Baños de Agua Santa,Tungurahua,Sierra,9906,3269,37.8,4.1
+TU0179,2025-06-01,Cuyabeno,Sucumbíos,Amazonía,7357,1120,61.8,
+TU0146,01/03/2025,Montañita,Santa Elena,Costa,6485,3819,90.4,4.5
+TU0142,2025-03-01,Mitad del Mundo,Pichincha,Sierra,7702,4041,41.7,4.0
+TU0096,2024-10-01,Montañita,Santa Elena,Costa,8947,2620,"59,1",4.5
+TU0002,2024-01-01,Mitad del Mundo,Pichincha,Sierra,4189,3431,72.6,4.4
+TU0180,2025-06-01,Ingapirca,Cañar,Sierra,7134,2805,69.5,4.5
+TU0086,2024-09-01,Montañita,Santa Elena,Costa,16684,3370,74.2,4.3
+TU0100,2024-10-01,Ingapirca,Cañar,SIERRA,10931,3344,61.7,4.3
+TU0140,2025-02-01,Ingapirca,Cañar,Sierra,10379,4777,49.4,4.5
+TU0232,2025-12-01,Mitad del Mundo,Pichincha,Sierra,17542,2840,62.8,4.3
+TU0098,2024-10-01,Islas Galápagos,Galápagos,Insular,6781,7014,363.7,4.8
+TU0139,2025-02-01,Cuyabeno,Sucumbíos,Amazonía,10924,2243,75.0,
+TU0118,2024-12-01,Islas Galápagos,Galápagos,Insular,14357,7559,359.7,4.0
+TU0224,2025-11-01,Parque Nacional Cajas,Azuay,Sierra,6378,3390,43.6,4.7
+TU0185,2025-07-01,Baños de Agua Santa,Tungurahua,Sierra,16129,5126,68.2,3.9
+TU0049,2024-05-01,Cuyabeno,Sucumbíos,Amazonía,7220,3992,72.4,4.2
+TU0104,2024-11-01,Parque Nacional Cajas,Azuay,Sierra,3977,3018,43.8,4.2
+TU0126,2025-01-01,Montañita,Santa Elena,Costa,8376,4466,53.7,4.3
+TU0157,2025-04-01,Puerto López,Manabí,Costa,11875,1916,40.5,4.3
+TU0200,2025-08-01,Ingapirca,Cañar,Sierra,11367,4817,38.1,4.0
