@@ -1,8 +1,8 @@
 # historia-equipo08-turismo 
 
-**Integrante 1:** rol (datos)	Kamila
+**Integrante 1:** Kamila
 
-**Integrante 2:** rol (visualización)	Valeria
+**Integrante 2:** Valeria
 
 **Tema del proyecto:**	Estudio de las atracciones de acuerdo a visitantes extranjeros y nacionales
 
